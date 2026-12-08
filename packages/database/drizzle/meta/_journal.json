@@ -15,6 +15,13 @@
       "when": 1795088203394,
       "tag": "0001_absurd_star_brand",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795687482983,
+      "tag": "0002_bouncy_puppet_master",
+      "breakpoints": true
     }
   ]
 }
